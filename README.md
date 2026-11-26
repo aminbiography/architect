@@ -2,9 +2,9 @@
 
 **A modern architecture landing page featuring visual presentation, team sections, design highlights, project statistics, and sponsor showcases.**
 
-**Live Website:** https://aminbiography.github.io/architect/
+---
 
-**GitHub Repository:** https://github.com/aminbiography/architect
+**Live Website:** https://aminbiography.github.io/architect/
 
 ---
 
