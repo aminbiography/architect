@@ -1,5 +1,5 @@
 <h1 align="center">
-Architect — Architecture Landing Page Application 
+Architect - Architecture Landing Page Application 
 </h1>
 
 <p align="center">
