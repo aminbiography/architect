@@ -1,4 +1,6 @@
-# Architect — Architecture Landing Page Application 
+<h1 align="center">
+Architect — Architecture Landing Page Application 
+</h1>
 
 <p align="center">
   <strong>A responsive landing page design for an architecture team or firm.</strong>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://aminbiography.github.io/architect/">Live Demo</a> ·
-  <a href="https://github.com/aminbiography/architect">GitHub Repository</a>
 </p>
 
 ---
