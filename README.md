@@ -1,4 +1,4 @@
-# Architect — Architecture Website Design
+# Architect — Architecture Website Design 
 
 **A modern architecture landing page featuring visual presentation, team sections, design highlights, project statistics, and sponsor showcases.**
 
