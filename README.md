@@ -1,6 +1,8 @@
 <h1 align="center">aminbiograph | Repository No. 07</h1>
 <p align="center">Figma to Code</p>
 
+---
+
 # Architect - Architecture Website Design 
 
 **A modern architecture landing page featuring visual presentation, team sections, design highlights, project statistics, and sponsor showcases.**
