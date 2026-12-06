@@ -61,25 +61,25 @@ Its layout combines clear content hierarchy, typography, imagery, spacing, and r
 architect/
 │
 ├── images/
-│   ├── banner.png
+│   ├── icons/
+│   │   ├── customers.png
+│   │   ├── email.png
+│   │   ├── projects.png
+│   │   └── ribon.png
+│   │
+│   ├── sponsors/
+│   │
 │   ├── architect.png
+│   ├── banner.png
 │   ├── team1.png
 │   ├── team2.png
 │   ├── team3.png
-│   ├── team4.png
-│   │
-│   ├── icons/
-│   │   ├── ribon.png
-│   │   ├── projects.png
-│   │   ├── customers.png
-│   │   └── email.png
-│   │
-│   └── sponsors/
-│       ├── spotify.png
-│       ├── amazon.png
-│       ├── google.png
-│       ├── telerama.png
-│       └── figma.png
+│   └── team4.png
+│
+├── project-resources/
+│   └── 01/
+│       ├── g3-architects.fig
+│       └── g3-architects.pdf
 │
 ├── styles/
 │   └── architects.css
