@@ -1,5 +1,7 @@
-<h1 align="center">aminbiograph | Repository No. 07</h1>
-<p align="center">Figma to Code</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-07-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 07">
+  <img src="https://img.shields.io/badge/Development-Figma%20to%20Code-purple?style=for-the-badge" alt="Figma to Code">
+</p>
 
 ---
 
