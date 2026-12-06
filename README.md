@@ -130,13 +130,9 @@ GitHub: https://github.com/aminbiography
 
 Repository: https://github.com/aminbiography/architect
 
-## License
-
-Please refer to the repository's license information for applicable usage, modification, and redistribution terms.
-
 ---
 
-**Architect — Explore Design. Discover Structure. Shape Spaces.**
+**Architect - Explore Design. Discover Structure. Shape Spaces.**
 
 ---
 
