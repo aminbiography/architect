@@ -118,19 +118,11 @@ Then visit:
 http://localhost:8000
 ```
 
-## Live Preview
-
-Explore the deployed website:
-
-https://aminbiography.github.io/architect/
-
 ## Author
 
 **Mohammad Aminul Islam**
 
 GitHub: https://github.com/aminbiography
-
-Repository: https://github.com/aminbiography/architect
 
 ---
 
